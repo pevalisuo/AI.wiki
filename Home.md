@@ -10,4 +10,5 @@ I just put here some example content. The studying days are:
 1. Thursday
 1. Friday
 
-[Test xyz](Test xyz)
+[Test xyz](Test_xyz)
+
